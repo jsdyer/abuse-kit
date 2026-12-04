@@ -6,7 +6,13 @@ Published at `coolcode.ca/abuse-kit/`.
 
 ## Using the tool
 
+For suspicious ads or lookalike checkouts, start with the [Canadian ticket scam reporting guide](https://coolcode.ca/abuse-kit/ticket-scams/). Its bridge example is fictional. Visitors can filter reporting options, copy a blank outline, download a private follow-up log or print the guide. It collects no case details and sends no reports.
+
+Edit the guide and its linked official sources in `web/ticket-scams/`. Review the advice and links before changing the review date. The normal offline build copies this directory and the existing Pages workflow publishes it.
+
 <!-- coolcode:guide -->
+For a suspicious ticket seller, the Canadian guide has a fictional example, reporting routes, an evidence checklist and a blank follow-up log. No report is sent automatically.
+
 Enter a domain, URL or public IP to find CDN, registrar and network abuse contacts and build an editable report. Contact order is a useful starting point, not a guarantee of responsibility or response speed; a CDN may conceal the origin host. “Someone else” clears the suggested recipient. Bulk mode extracts IPv4 and IPv6 from logs, skips private/reserved addresses, and exports network/contact results plus lookup failures as CSV. Nothing is sent as a report automatically, and the suspect site is never contacted.
 <!-- /coolcode:guide -->
 

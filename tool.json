@@ -1,7 +1,7 @@
 {
   "id": "abuse-kit",
   "title": "Abuse Kit",
-  "description": "Find who to report a phishing site, scam domain or abusive IP address to, and draft the report.",
+  "description": "Find reporting contacts and draft an abuse report. A Canadian ticket scam guide explains what to save, who to tell and how to follow up.",
   "category": "security",
   "tags": [
     "phishing",
@@ -9,7 +9,11 @@
     "rdap",
     "asn",
     "whois",
-    "registrar"
+    "registrar",
+    "ticket scams",
+    "fake ads",
+    "impersonation",
+    "report fraud"
   ],
   "icon": "mail",
   "url": "/abuse-kit/",

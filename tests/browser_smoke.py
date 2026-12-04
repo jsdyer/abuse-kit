@@ -69,6 +69,19 @@ def main():
                 for host in ("cloudflare-dns.com", "rdap.org", "stat.ripe.net"):
                     page.route(f"https://{host}/**", respond)
                 page.goto(f"http://127.0.0.1:{server.server_port}/abuse-kit/")
+                page.locator('a[href="./ticket-scams/"]').click()
+                page.wait_for_selector('#scenario')
+                page.select_option('#scenario', 'paid')
+                assert 'account first' in page.locator('article:visible h3').first.inner_text()
+                page.select_option('#scenario', 'waiting')
+                assert page.locator('article:visible').count() == 2
+                page.emulate_media(media='print')
+                assert page.locator('article:visible').count() == 7
+                page.emulate_media(media='screen')
+                with page.expect_download() as download:
+                    page.locator('a[download]').click()
+                assert 'Private case reference' in download.value.path().read_text()
+                page.go_back()
                 page.locator("#lookup-input").fill("https://login.phish.example/verify")
                 page.locator("#lookup-form button").click()
                 page.wait_for_selector("#lookup-result:not([hidden])")
